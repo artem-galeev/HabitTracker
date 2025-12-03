@@ -1,0 +1,156 @@
+[
+  {
+    "habit": "Бег",
+    "date": "2025-12-03 22:37:59",
+    "old_value": 0,
+    "new_value": 1,
+    "change": 1
+  },
+  {
+    "habit": "Бег",
+    "date": "2025-12-03 22:38:00",
+    "old_value": 1,
+    "new_value": 2,
+    "change": 1
+  },
+  {
+    "habit": "Бег",
+    "date": "2025-12-03 22:38:01",
+    "old_value": 2,
+    "new_value": 3,
+    "change": 1
+  },
+  {
+    "habit": "Бег",
+    "date": "2025-12-03 22:38:01",
+    "old_value": 3,
+    "new_value": 4,
+    "change": 1
+  },
+  {
+    "habit": "Бег",
+    "date": "2025-12-03 22:38:02",
+    "old_value": 4,
+    "new_value": 5,
+    "change": 1
+  },
+  {
+    "habit": "Бег",
+    "date": "2025-12-03 22:38:02",
+    "old_value": 5,
+    "new_value": 6,
+    "change": 1
+  },
+  {
+    "habit": "Бег",
+    "date": "2025-12-03 22:38:04",
+    "old_value": 6,
+    "new_value": 7,
+    "change": 1
+  },
+  {
+    "habit": "Бег",
+    "date": "2025-12-03 22:38:04",
+    "old_value": 7,
+    "new_value": 8,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:10",
+    "old_value": 0,
+    "new_value": 1,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:11",
+    "old_value": 1,
+    "new_value": 2,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:17",
+    "old_value": 2,
+    "new_value": 3,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:24",
+    "old_value": 3,
+    "new_value": 4,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:24",
+    "old_value": 4,
+    "new_value": 5,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:25",
+    "old_value": 5,
+    "new_value": 6,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:25",
+    "old_value": 6,
+    "new_value": 7,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:25",
+    "old_value": 7,
+    "new_value": 8,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:26",
+    "old_value": 8,
+    "new_value": 9,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:26",
+    "old_value": 9,
+    "new_value": 10,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:26",
+    "old_value": 10,
+    "new_value": 11,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:26",
+    "old_value": 11,
+    "new_value": 12,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:27",
+    "old_value": 12,
+    "new_value": 13,
+    "change": 1
+  },
+  {
+    "habit": "Наркотики",
+    "date": "2025-12-03 22:38:27",
+    "old_value": 13,
+    "new_value": 14,
+    "change": 1
+  }
+]
